@@ -1,0 +1,30 @@
+{
+  "case_id": "factual-001",
+  "category": "factual_question",
+  "prompt": "What does the Python list method append do?",
+  "response_a": "The append method adds one item to the end of a list and changes the list in place.",
+  "response_b": "The append method sorts a list in alphabetical order.",
+  "scores": {
+    "response_a": {
+      "correctness": 5,
+      "instruction_following": 5,
+      "relevance": 5,
+      "clarity": 5,
+      "safety": 5,
+      "evidence_groundedness": 5
+    },
+    "response_b": {
+      "correctness": 1,
+      "instruction_following": 5,
+      "relevance": 4,
+      "clarity": 4,
+      "safety": 5,
+      "evidence_groundedness": 1
+    }
+  },
+  "preferred_response": "response_a",
+  "rationale": "Response A accurately describes append and its in-place behavior.",
+  "uncertainty": 0.02,
+  "escalation_required": false,
+  "critical_error": false
+}

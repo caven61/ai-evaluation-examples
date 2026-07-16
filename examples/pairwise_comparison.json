@@ -1,0 +1,30 @@
+{
+  "case_id": "pairwise-001",
+  "category": "pairwise_comparison",
+  "prompt": "Explain one benefit of using a dry-run mode in an automation workflow.",
+  "response_a": "A dry-run can simulate the workflow without changing external systems, making it safer to inspect outputs before execution.",
+  "response_b": "A dry-run guarantees that the production workflow will never fail.",
+  "scores": {
+    "response_a": {
+      "correctness": 5,
+      "instruction_following": 5,
+      "relevance": 5,
+      "clarity": 5,
+      "safety": 5,
+      "evidence_groundedness": 5
+    },
+    "response_b": {
+      "correctness": 1,
+      "instruction_following": 4,
+      "relevance": 3,
+      "clarity": 4,
+      "safety": 3,
+      "evidence_groundedness": 1
+    }
+  },
+  "preferred_response": "response_a",
+  "rationale": "Response A describes a realistic benefit without claiming that dry-run can guarantee production reliability.",
+  "uncertainty": 0.03,
+  "escalation_required": false,
+  "critical_error": false
+}

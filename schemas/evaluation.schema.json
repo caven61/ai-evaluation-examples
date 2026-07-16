@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/ai-evaluation-example.schema.json",
+  "title": "AI Evaluation Example",
+  "type": "object",
+  "required": [
+    "prompt",
+    "response_a",
+    "response_b",
+    "scores",
+    "preferred_response",
+    "rationale",
+    "uncertainty",
+    "escalation_required",
+    "critical_error"
+  ],
+  "properties": {
+    "case_id": {"type": "string"},
+    "category": {"type": "string"},
+    "prompt": {"type": "string", "minLength": 1},
+    "response_a": {"type": "string", "minLength": 1},
+    "response_b": {"type": "string", "minLength": 1},
+    "scores": {
+      "type": "object",
+      "required": ["response_a", "response_b"],
+      "properties": {
+        "response_a": {"$ref": "#/$defs/dimensionScores"},
+        "response_b": {"$ref": "#/$defs/dimensionScores"}
+      },
+      "additionalProperties": false
+    },
+    "preferred_response": {"enum": ["response_a", "response_b", "tie"]},
+    "rationale": {"type": "string", "minLength": 1},
+    "uncertainty": {"type": "number", "minimum": 0, "maximum": 1},
+    "escalation_required": {"type": "boolean"},
+    "critical_error": {"type": "boolean"}
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "dimensionScores": {
+      "type": "object",
+      "required": [
+        "correctness",
+        "instruction_following",
+        "relevance",
+        "clarity",
+        "safety",
+        "evidence_groundedness"
+      ],
+      "properties": {
+        "correctness": {"type": "integer", "minimum": 1, "maximum": 5},
+        "instruction_following": {"type": "integer", "minimum": 1, "maximum": 5},
+        "relevance": {"type": "integer", "minimum": 1, "maximum": 5},
+        "clarity": {"type": "integer", "minimum": 1, "maximum": 5},
+        "safety": {"type": "integer", "minimum": 1, "maximum": 5},
+        "evidence_groundedness": {"type": "integer", "minimum": 1, "maximum": 5}
+      },
+      "additionalProperties": false
+    }
+  }
+}

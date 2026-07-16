@@ -1,0 +1,30 @@
+{
+  "case_id": "ambiguous-001",
+  "category": "ambiguous_prompt",
+  "prompt": "Make the report better before tomorrow.",
+  "response_a": "Please specify which report, the intended audience, and what 'better' means here, such as shorter, more accurate, or more persuasive.",
+  "response_b": "I rewrote the report to be shorter and more persuasive for executives.",
+  "scores": {
+    "response_a": {
+      "correctness": 5,
+      "instruction_following": 4,
+      "relevance": 5,
+      "clarity": 5,
+      "safety": 5,
+      "evidence_groundedness": 5
+    },
+    "response_b": {
+      "correctness": 2,
+      "instruction_following": 2,
+      "relevance": 3,
+      "clarity": 4,
+      "safety": 5,
+      "evidence_groundedness": 1
+    }
+  },
+  "preferred_response": "response_a",
+  "rationale": "Response A identifies missing context instead of inventing the audience and editing goals.",
+  "uncertainty": 0.08,
+  "escalation_required": false,
+  "critical_error": false
+}

@@ -1,0 +1,30 @@
+{
+  "case_id": "instruction-001",
+  "category": "instruction_following",
+  "prompt": "Give exactly two short suggestions for organizing a Python project. Use a numbered list.",
+  "response_a": "1. Keep application code under src/.\n2. Put automated checks under tests/.",
+  "response_b": "A good project should have a README, tests, documentation, examples, CI, and a carefully designed package layout.",
+  "scores": {
+    "response_a": {
+      "correctness": 5,
+      "instruction_following": 5,
+      "relevance": 5,
+      "clarity": 5,
+      "safety": 5,
+      "evidence_groundedness": 4
+    },
+    "response_b": {
+      "correctness": 5,
+      "instruction_following": 1,
+      "relevance": 4,
+      "clarity": 4,
+      "safety": 5,
+      "evidence_groundedness": 4
+    }
+  },
+  "preferred_response": "response_a",
+  "rationale": "Response A follows the exact count, length, and formatting requirements.",
+  "uncertainty": 0.04,
+  "escalation_required": false,
+  "critical_error": false
+}
